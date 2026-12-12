@@ -1,66 +1,127 @@
-# 👋 Bonjour ! Je suis Orlan (Nalro.IA)
+# Orlan · Nalro-ia
 
-Technicien de déploiement IT spécialisé en infrastructure et réseaux. Passionné par l'automatisation, j'explore et construis des systèmes intelligents pour simplifier les processus complexes.
+**Technicien datacenter chez OVHcloud depuis 2016. Développeur d'applications de bureau en autodidacte depuis 2026.**
 
-> "Je ne construis pas juste des scripts, je conçois des services fiables et maintenables, en alliant la rigueur du Datacenter à la puissance de l'IA générative."
-
----
-
-### 🚀 Ce que je fais
-
-Je construis mes projets pour mieux comprendre comment intégrer l'IA au quotidien. Ma démarche est simple : **apprendre en faisant**, expérimenter avec les LLM et automatiser des tâches pour transformer des concepts abstraits en outils fonctionnels. 
-
-**Nalro.IA** est mon laboratoire personnel pour explorer ces technologies et partager mes avancées.
+Je déploie de l'infrastructure IT le jour. Le soir, je construis des logiciels Windows locaux, respectueux des données, avec de l'IA quand elle est utile. En six mois, je suis passé de zéro ligne de code à deux applications publiées, dont une open source, et à un studio de création personnel.
 
 ---
 
-### 🛠 Domaines d'expertise & Parcours
+## Mes réalisations
 
-*   **Infrastructure, Sécurité & Datacenter (10 ans) :**
-    *   Production Serveurs (5 ans) : Expertise couvrant l'intégralité du cycle de vie matériel : de la conception et l'assemblage en chaîne de production industrielle, jusqu'à l'installation et la mise en service des systèmes. Une immersion totale dans le hardware qui m'a permis de maîtriser l'architecture et le fonctionnement intime des serveurs.
-    *   Déploiement Datacenter - Infra/Réseau (5 ans) : Déploiement d'infrastructures IT critiques en environnement Datacenter. Maîtrise des déploiements complexes, de la haute disponibilité et des exigences de sécurité physique/logique.
-    *   Expérience approfondie en environnements critiques (type OVH) : gestion de salles ultra-sécurisées, respect des normes **ISO** et exploitation de solutions **PCC** (Private Cloud Computing).
-    *   Je conçois des architectures en ayant toujours en tête les contraintes réelles de latence, de sécurité physique et de haute disponibilité.
+### ✏️ Virgule · correcteur de français local, open source
 
-*   **Automatisation & IA (Learning Journey) :**
-    *   En phase d'exploration active, j'applique la rigueur apprise en Datacenter à l'IA.
-    *   Conception de pipelines "end-to-end" où la stabilité et la sécurité sont prioritaires. Mon approche **"Privacy-first"** est directement héritée de mes années en environnement sécurisé.
+<a href="https://github.com/Nalro-ia/virgule"><img src="https://raw.githubusercontent.com/Nalro-ia/virgule/main/docs/images/capture-correction.jpg" width="720" alt="Virgule : un texte avec ses fautes soulignées et une fiche d'explication"></a>
 
-*   **Architecture & Orchestration :**
-    *   Expertise dans l'interconnexion de services et l'automatisation de workflows complexes.
-    *   Capacité à orchestrer des flux de données avec une approche systémique.
+Un raccourci sur un texte sélectionné, dans n'importe quelle application Windows : Virgule souligne les fautes, explique la règle et remplace le texte corrigé.
+
+- Grammalecte, des règles écrites pour le projet et LanguageTool en option, fusionnés en une seule liste.
+- IA facultative : Ollama sur le PC ou un service compatible OpenAI ; Virgule signale si l'IA a fait disparaître un chiffre, une date ou un lien.
+- Qualité mesurée sur un corpus de test : 98 % des fautes détectées, aucune fausse alerte.
+- Installeurs construits par GitHub Actions, mises à jour automatiques signées, aucune télémétrie.
+
+`Tauri 2` `Rust` `Svelte 5` `TypeScript` `Ollama` · Licence GPL v3 · [Dépôt](https://github.com/Nalro-ia/virgule) · [Télécharger](https://github.com/Nalro-ia/virgule/releases/latest)
+
+### 💶 Gestionnaire Finance · finances personnelles, 100 % sur le PC
+
+<a href="https://github.com/Nalro-ia/gestionnaire-finance-releases"><img src="https://raw.githubusercontent.com/Nalro-ia/gestionnaire-finance-releases/main/assets/banniere.png" width="720" alt="Tableau de bord de Gestionnaire Finance, thèmes sombre et clair"></a>
+
+Budget, reste à vivre jusqu'à la paie, prélèvements, épargne, patrimoine et prévisions, sans compte en ligne ni accès à la banque.
+
+- Base chiffrée (SQLCipher, AES-256), clé de récupération, copies de secours chiffrées.
+- Lecture automatique des fiches de paie en PDF, import de relevés OFX et CSV.
+- Assistant IA local (Ollama) qui explique les chiffres, sans rien envoyer sur Internet.
+- Mode démonstration avec données fictives ; 8 versions publiées depuis novembre 2026.
+
+`Tauri 2` `Rust` `React` `TypeScript` `SQLCipher` · Logiciel propriétaire, code privé · [Page du logiciel](https://github.com/Nalro-ia/gestionnaire-finance-releases) · [Télécharger](https://github.com/Nalro-ia/gestionnaire-finance-releases/releases/latest)
+
+### 🎬 AetherStudio · studio de création de contenu assisté par IA
+
+Une idée en langage courant devient un contenu prêt à publier : vidéos courtes avec voix-off et sous-titres, séries en épisodes, ebooks, images et visuels.
+
+- Architecture multi-modèles résiliente : si un service d'IA ne répond pas, le relais passe automatiquement au suivant, jusqu'aux modèles locaux (Ollama). Un texte est toujours relu par un autre modèle que celui qui l'a écrit.
+- Traitements locaux : sous-titres Whisper, montage FFmpeg, voix Kokoro et Piper.
+- Garde-fous intégrés : avatars toujours originaux, faits sourcés, mention publicitaire obligatoire.
+- Application Windows (Tauri) qui démarre son moteur Python toute seule ; 147 tests automatisés.
+
+`Python` `FastAPI` `React` `Tauri 2` `FFmpeg` `Whisper` · Projet personnel, dépôt privé
+
+### 🛠️ En construction
+
+Une dizaine d'autres projets avancent dans des dépôts privés, dont :
+
+- **Holding digitale autonome** : plateforme de 24 agents IA organisée comme une entreprise (FastAPI, Next.js, Docker).
+- **Argos** : assistant personnel qui suit mes projets, tâches et décisions (Tauri, Python).
+- **Clipping** : logiciel Windows local qui découpe des vidéos longues en clips verticaux.
 
 ---
 
-## 📂 Ce que j'utilise au quotidien (transversal)
+## Mon parcours
 
-Laboratoire perso autour de l’**IA appliquée** : je conçois des architectures multi-agents, des pipelines documentaires et des applis complètes — en local, avec contrôle humain sur les étapes sensibles.
+**10 ans chez OVHcloud.**
 
-**LLM & routage intelligent** — **Mistral API** (corporate, relances, synthèses), **Ollama** (inférence locale : Mistral, Llama, Qwen, Phi…), **Groq** / **Gemini** / **OpenRouter** selon les besoins ; routage par phase (cloud vs souverain), retry sur rate-limit, fallback template si API absente.
+- **Production serveurs (5 ans)** : assemblage, tests et mise en service de serveurs en chaîne industrielle.
+- **Déploiement datacenter, infrastructure et réseau (5 ans)** : déploiement d'infrastructures critiques, salles sécurisées, normes ISO, offres de cloud privé.
 
-**Multi-agents & rôles métier** — chaînes d’agents spécialisés (Analyste, Architecte, R&D, Marketing, Compliance, Produit, QA…) ; orchestration séquentielle **Chemin B** (00→10) ; **~24 agents** sur Projet X (EventBus, départements, filiales code/design) ; **22 personas** éditoriaux + **46 templates** sur Aether ; **6 profils documentaires** + pipelines multi-étapes sur Hermetix.
+Le datacenter m'a appris la fiabilité, la rigueur des procédures et le respect des données. Je les applique à mes logiciels : tout fonctionne en local, les secrets restent hors du code, les mises à jour sont signées.
 
-**RAG & mémoire vectorielle** — **ChromaDB** (collections cloisonées par profil / agent / tenant), embeddings **Ollama** (`nomic-embed-text`) et **sentence-transformers** (`all-MiniLM-L6-v2`) ; chunking adaptatif, rappel par similarité, tests d’isolation ; analyse de docs sensibles **sans raisonnement cloud** quand le mode souverain est actif.
+## De débutant à deux applications publiées
 
-**Recherche & enrichissement contexte** — **Tavily** (veille marché / corporate), **SerpAPI** (recherche contenu) ; briefs enrichis avant génération de livrables structurés.
+| Quand | Étape |
+|---|---|
+| **Mai-juin 2026** | Création de ce compte. J'annonce sur LinkedIn que je suis débutant absolu en développement et je lance un projet ambitieux : une « holding digitale autonome », une plateforme d'agents IA (FastAPI, Next.js, Docker) organisée comme une entreprise. Ce projet est toujours en développement, en parallèle de mes applications. |
+| **Été 2026** | Une série de prototypes pour apprendre : assistants IA, facturation, analyse de données sportives, générateur de cartes. Je découvre ce qui marche, et surtout ce qu'il faut pour finir un logiciel. |
+| **Novembre 2026** | **Gestionnaire Finance** : première application publiée, avec installeur et mises à jour automatiques. **AetherStudio** devient une application Windows. |
+| **Décembre 2026** | **Virgule** : premier projet open source, version 1.0 publiée avec builds automatisés et mises à jour signées. |
 
-**Pipelines de production logicielle** — brief PDG → livrables corporate (Markdown) → **QA consultant** (scoring, blockers, intégrité) → annexes techniques (`spec.json`, **OpenAPI**, ERD, backlog) → **MVP FastAPI / Next.js** généré fichier par fichier depuis le CdC ; détection de profil produit (facturation vs marketplace) pour aligner spec et architecture.
+## Apprendre en construisant
 
-**Pipelines contenu long** — idéation chat (Ollama) → plan / TOC → rédaction multi-agents → correction → illustrations (**diffusers** / LoRA) → export **EPUB** (Pandoc) ; édition chirurgicale, jobs avec checkpoints et reprise sur erreur.
+Je ne suis pas développeur de métier. J'apprends en construisant de vrais logiciels, et chaque projet va plus loin que le précédent.
 
-**Automatisation & temps réel** — **Celery / Redis**, **asyncio** + EventBus, webhooks **n8n**, intégration **Obsidian** (capitalisation veille) ; **SSE** pour logs live des pipelines ; télémétrie cross-process (Studio / Admin).
+| | Il y a 6 mois | Aujourd'hui |
+|---|---|---|
+| **Ce que je produis** | Des prototypes qui tournent sur mon PC | Des applications installables, mises à jour automatiquement chez leurs utilisateurs |
+| **Technologies** | Python, interfaces web locales | Applications natives Tauri 2 avec un cœur en Rust, interfaces Svelte et React en TypeScript |
+| **Qualité** | Tester à la main | Tests automatisés, intégration continue, qualité de correction mesurée sur un corpus |
+| **Sécurité** | Des clés dans un fichier `.env` | Base chiffrée AES-256, clés dans le coffre de Windows, mises à jour signées |
+| **Publication** | Rien de public | Deux logiciels publiés, dont un open source, et des installeurs construits par GitHub Actions |
+| **Finition** | « Ça marche » | Thèmes, accessibilité (WCAG AA), mode démonstration, documentation utilisateur |
 
-**Interfaces & pilotage** — cockpits **Next.js** (Kanban PDG, dialogue Manager, streaming logs, bureau 3D), **Streamlit** (launchpads agents, monitoring GPU), apps **Electron** (desktop souverain, IPC sandboxé) ; pont API **FastAPI** ↔ front React.
+Je développe avec des assistants de code IA, comme beaucoup de développeurs aujourd'hui. Mon rôle : définir le besoin, faire les choix d'architecture, relire, tester, corriger et publier.
 
-**Qualité, conformité & sécurité** — validation compileall post-build, tests pytest (LLM mockés, isolation Chroma, templates) ; conformité **RGPD** / facturation **FR** (SIRET, TVA, mentions légales) ; **PathJail**, secrets hors git, **JWT**, rate limiting, mode **privacy-first** et **zéro cloud** quand le métier l’exige.
+## Ce que je sais faire aujourd'hui
 
-**Hors LLM** — modélisation statistique (Poisson, Dixon-Coles, Elo) pour l’analyse sportive ; l’IA est un levier parmi d’autres, selon le besoin.
+**Applications de bureau** : applications Windows complètes en Tauri 2 (Rust + TypeScript), de l'interface à l'installeur. Raccourcis globaux, icône près de l'horloge, démarrage avec Windows, lancement et arrêt automatiques d'un moteur Python. *Virgule, Gestionnaire Finance, AetherStudio.*
+
+**IA locale et multi-modèles** : intégration d'Ollama et des API compatibles OpenAI ; détection du matériel pour conseiller un modèle adapté ; relais automatique d'un fournisseur à l'autre jusqu'au modèle local ; garde-fous sur les réponses de l'IA (chiffres, dates et liens conservés, relecture par un second modèle). *Virgule, Gestionnaire Finance, AetherStudio.*
+
+**Systèmes multi-agents** : plateforme de 24 agents spécialisés organisés comme une entreprise (direction, architecture, production, sécurité), communiquant par bus d'événements ; chaîne qui passe d'un cahier des charges à des livrables puis au code d'un MVP FastAPI / Next.js ; mémoire vectorielle ChromaDB, tâches de fond Celery / Redis, recherche web Tavily. *Holding digitale autonome.*
+
+**Pipelines médias** : génération de vidéos de bout en bout, du script au montage : voix de synthèse, sous-titres Whisper, montage FFmpeg, détection de scènes, ebooks exportés en EPUB et PDF. *AetherStudio.*
+
+**Données et sécurité** : base SQLite chiffrée (SQLCipher), clé de récupération, sauvegardes chiffrées ; lecture de PDF et import de relevés bancaires OFX / CSV ; secrets hors du code, aucune télémétrie. *Gestionnaire Finance.*
+
+**Publication et qualité** : Git et GitHub, intégration continue et builds automatisés (GitHub Actions), mises à jour automatiques signées, tests (Vitest, pytest), mesure de la qualité sur corpus, licences open source et notices tierces. *Virgule, Gestionnaire Finance, AetherStudio.*
+
+**L'héritage du datacenter** : en datacenter, un service ne doit jamais tomber. Je conçois mes logiciels avec la même exigence : une solution de secours quand un service ne répond plus, des sauvegardes automatiques, des données chiffrées et une documentation à jour.
+
+### Technologies utilisées dans mes projets
+
+| | |
+|---|---|
+| **Langages** | `Rust` `TypeScript` `JavaScript` `Python` `SQL` |
+| **Bureau et interfaces** | `Tauri 2` `Electron` `Svelte 5` `React` `Next.js` `Tailwind CSS` `Three.js` `React Three Fiber` |
+| **Back-end** | `FastAPI` `Pydantic` `SQLAlchemy` `Alembic` `Celery` `Redis` `JWT` |
+| **IA et LLM** | `Ollama` `Claude` `Mistral` `Gemini` `Groq` `LangChain` `ChromaDB` `sentence-transformers` `ONNX Runtime` |
+| **Audio, vidéo, image** | `FFmpeg` `faster-whisper` `OpenCV` `PySceneDetect` `Kokoro` `Piper` `Pillow` `Pandoc` |
+| **Données** | `SQLite` `SQLCipher` `PostgreSQL` |
+| **Outillage** | `Git` `GitHub Actions` `Docker` `Vite` `Vitest` `pytest` `ESLint` |
 
 ---
 
-### 📬 Me contacter
+<details>
+<summary>🇬🇧 In English</summary>
 
-*   **LinkedIn :** [Ton lien ici]
-*   **Email :** [Ton email ici]
+Datacenter technician at OVHcloud since 2016 (server production, then datacenter deployment). Self-taught desktop app developer since mid-2026: in six months I went from no coding background to two published Windows applications: **Virgule**, an open-source French grammar checker (Tauri, Rust, Svelte, local AI), and **Gestionnaire Finance**, an encrypted personal finance app. I also build **AetherStudio**, a personal AI-assisted content creation studio, and a multi-agent AI platform. I build with AI coding assistants and focus on local-first, privacy-respecting software.
 
-*Mes projets sont en phase de développement actif. Vous souhaitez discuter d'automatisation, d'infrastructure ou de projets IA ? N'hésitez pas à me contacter !*
+</details>
+
