@@ -125,3 +125,5 @@ Datacenter technician at OVHcloud since 2016 (server production, then datacenter
 
 </details>
 
+
+📫 Me contacter : [LinkedIn](https://www.linkedin.com/in/orlan-shipman-a5601a150/)
