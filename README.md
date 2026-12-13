@@ -62,6 +62,8 @@ Une dizaine d'autres projets avancent dans des dépôts privés, dont :
 - **Production serveurs (5 ans)** : assemblage, tests et mise en service de serveurs en chaîne industrielle.
 - **Déploiement datacenter, infrastructure et réseau (5 ans)** : déploiement d'infrastructures critiques, salles sécurisées, normes ISO, offres de cloud privé.
 
+Sur le terrain, j'ai aussi développé un outil utilisé chaque jour par mon équipe depuis plusieurs mois.
+
 Le datacenter m'a appris la fiabilité, la rigueur des procédures et le respect des données. Je les applique à mes logiciels : tout fonctionne en local, les secrets restent hors du code, les mises à jour sont signées.
 
 ## De débutant à deux applications publiées
