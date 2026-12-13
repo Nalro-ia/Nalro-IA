@@ -36,6 +36,8 @@ Budget, reste à vivre jusqu'à la paie, prélèvements, épargne, patrimoine et
 
 ### 🎬 AetherStudio · studio de création de contenu assisté par IA
 
+<a href="https://github.com/Nalro-ia/AetherStudio-showcase"><img src="https://raw.githubusercontent.com/Nalro-ia/AetherStudio-showcase/main/demo-ecrans.gif" width="720" alt="Visite rapide des écrans d'AetherStudio"></a>
+
 Une idée en langage courant devient un contenu prêt à publier : vidéos courtes avec voix-off et sous-titres, séries en épisodes, ebooks, images et visuels.
 
 - Architecture multi-modèles résiliente : si un service d'IA ne répond pas, le relais passe automatiquement au suivant, jusqu'aux modèles locaux (Ollama). Un texte est toujours relu par un autre modèle que celui qui l'a écrit.
@@ -43,7 +45,7 @@ Une idée en langage courant devient un contenu prêt à publier : vidéos court
 - Garde-fous intégrés : avatars toujours originaux, faits sourcés, mention publicitaire obligatoire.
 - Application Windows (Tauri) qui démarre son moteur Python toute seule ; 147 tests automatisés.
 
-`Python` `FastAPI` `React` `Tauri 2` `FFmpeg` `Whisper` · Projet personnel, dépôt privé
+`Python` `FastAPI` `React` `Tauri 2` `FFmpeg` `Whisper` · Projet personnel, dépôt privé · [Vitrine : captures et exemples](https://github.com/Nalro-ia/AetherStudio-showcase)
 
 ### 🛠️ En construction
 
