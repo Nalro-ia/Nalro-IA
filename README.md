@@ -51,7 +51,7 @@ Une idée en langage courant devient un contenu prêt à publier : vidéos court
 
 Une dizaine d'autres projets avancent dans des dépôts privés, dont :
 
-- **Holding digitale autonome** : plateforme de 24 agents IA organisée comme une entreprise (FastAPI, Next.js, Docker). Elle a déjà produit un premier logiciel à partir d'un cahier des charges : **Factur'Libre**, une application de facturation pour freelances (MVP FastAPI + Next.js).
+- **Holding digitale autonome** : plateforme de 24 agents IA organisée comme une entreprise (FastAPI, Next.js, Docker). À partir d'un cahier des charges, elle a produit la base d'un premier logiciel, que j'ai ensuite finalisé : **Factur'Libre**, une application de facturation pour freelances (MVP FastAPI + Next.js).
 - **Argos** : assistant personnel qui suit mes projets, tâches et décisions (Tauri, Python).
 - **Clipping** : logiciel Windows local qui découpe des vidéos longues en clips verticaux.
 
