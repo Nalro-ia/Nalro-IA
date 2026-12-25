@@ -130,4 +130,4 @@ Datacenter technician at OVHcloud since 2016 (server production, then datacenter
 </details>
 
 
-📫 Me contacter : nalro-ia@proton.me
+📫 Me contacter : nalro.contact@proton.me
